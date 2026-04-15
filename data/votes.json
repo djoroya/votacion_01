@@ -1,0 +1,30 @@
+{
+  "title": "Sistema de votacion",
+  "options": [
+    "Opcion A",
+    "Opcion B",
+    "Opcion C"
+  ],
+  "votes": [
+    {
+      "voterName": "Jesus",
+      "option": "Opcion B",
+      "createdAt": "2026-04-13T10:31:02.941Z"
+    },
+    {
+      "voterName": "Daniel",
+      "option": "Opcion C",
+      "createdAt": "2026-04-13T10:31:17.340Z"
+    },
+    {
+      "voterName": "Jesus01",
+      "option": "Opcion B",
+      "createdAt": "2026-04-13T14:59:28.623Z"
+    },
+    {
+      "voterName": "Jesus02",
+      "option": "Opcion A",
+      "createdAt": "2026-04-13T14:59:36.765Z"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "votacion-01",
+  "version": "1.0.0",
+  "description": "Sistema de votacion web sencillo con Node.js y Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "votacion",
+    "express",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

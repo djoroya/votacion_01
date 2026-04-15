@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de votacion</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel hero">
+        <p class="eyebrow">Aplicacion web</p>
+        <h1 id="poll-title">Sistema de votacion</h1>
+        <p class="description">
+          Registra un voto por persona y consulta los resultados actualizados al
+          instante.
+        </p>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-label">Total de votos</span>
+            <strong id="total-votes">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Emitir voto</h2>
+        <form id="vote-form" class="vote-form">
+          <label class="field">
+            <span>Nombre del votante</span>
+            <input
+              id="voter-name"
+              name="voterName"
+              type="text"
+              placeholder="Escribe tu nombre"
+              required
+            />
+          </label>
+
+          <label class="field">
+            <span>Selecciona una opcion</span>
+            <select id="vote-option" name="option" required></select>
+          </label>
+
+          <div class="actions">
+            <button type="submit" class="primary">Votar</button>
+            <button type="button" id="reset-button" class="secondary">
+              Reiniciar votos
+            </button>
+          </div>
+        </form>
+
+        <p id="message" class="message" aria-live="polite"></p>
+      </section>
+
+      <section class="panel">
+        <div class="results-header">
+          <h2>Resultados</h2>
+          <button type="button" id="refresh-button" class="ghost">
+            Actualizar
+          </button>
+        </div>
+
+        <div id="results" class="results"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
